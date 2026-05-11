@@ -4,36 +4,143 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
     <title>CV</title>
 </head>
 <body>
     <header>
-        <img src="" alt="Photo de Jason Becq">
-        <div>
+        <a href="images/Photo-De-profil.jpg" target="_blank">
+            <img src="images/Photo-De-profil.jpg" alt="Photo de profil">
+        </a>
+        <div class="Header-content">
             <h1>Jason Becq</h1>
             <h2>Développeur Web et Web Mobile</h2>
+            <div class="Contact-grid">
+                <div class="Contact-item">
+                    <img src="images/mail.png" alt="Icone Mail">
+                <a href="mailto:jasonbecq@gmail.com">Mail</a>
+                </div>
+                <div class="Contact-item">
+                    <img src="images/house.png" alt="Icone Adresse">
+                    <a href="https://maps.app.goo.gl/25YKUuVEcM5tZuMy6">Adresse</a>
+                </div>
+                <div class="Contact-item">
+                    <img src="images/phone.png" alt="Icone Téléphone">
+                    <a href="tel:+33000000000">Téléphone</a>
+                </div>
+                <div class="Contact-item">
+                    <img src="images/car.png" alt="Icone Permis">
+                    <p>Permis B</p>
+                </div>
+            </div>
         </div>
     </header>
     <main>
         <aside>
             <h3>Compétences</h3>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
+            <div class="Skill-item">
+                <ul>
+                <li>HTML <span class="Stars">★★★★☆</span></li>
+                <li>CSS <span class="Stars">★★★★☆</span></li>
+                <li>JavaScript <span class="Stars">★★☆☆☆</span></li>
+                <li>PHP <span class="Stars">★☆☆☆☆</span></li>
+                </ul>
+            </div>
+            <h3>Langues</h3>
+            <ul class="Language-list">
+                <li>Français <span>langue maternelle</span></li>
+                <li>Anglais <span>Professionnel</span></li>
+                <li>Espagnol <span>Notions</span></li>
+            </ul>
+            <h3>Qualités</h3>
+            <ul class="Aside-list">
+                <li>Esprit d'équipe</li>
+                <li>Autonomie</li>
+                <li>Organisation</li>
+                <li>Créativité</li>
+                <li>Rigoureux</li>
+                <li>Curieux</li>
+            </ul>
+            <h3>Centres d'intérêt</h3>
+            <ul class="Aside-list">
+                <li>Lecture</li>
+                <li>Photographie</li>
+                <li>Développement web</li>
             </ul>
         </aside>
         <section>
             <article>
                 <h3>Profil</h3>
                 <p>
-                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolores nihil illo, rem rerum sit labore voluptates, recusandae mollitia facere itaque quo earum cupiditate id nisi et, dolore eos enim excepturi!
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius at ea magni libero repellendus quod, aliquid laudantium sed vitae tempore porro similique iste perspiciatis placeat illo ducimus eveniet est expedita?
+                    Passioné par 'informatique et le numérique, j'apprends quotidiennement à utiliser différentes applications et logiciels, aussi bien pour la gestion que pour le développement web et mobile. Actuellement en formation pour devenir développeur web et web mobile.
                 </p>
+            </article>
+            <article>
+                <h3>formations</h3>
+                <div class="survol-item">
+                    <div class="Exp-info">
+                        <h4>Titre Professionnel DWWM en cours</h4>
+                        <span class="Sub-text">Centre Européen de Formation</span>
+                    </div>
+                    <p class="Date">2025/2026</p>
+                </div>
+                <div class="survol-item">
+                    <div class="Exp-info">
+                        <h4>Baccalauréat STI2D Mention assez bien</h4>
+                        <span class="Sub-text">Gaston Crampe</span>
+                    </div>
+                    <p class="Date">2022</p>
+                </div>
+            </article>
+            <article>
+                <h3>stages</h3>
+                <div class="survol-item">
+                    <div class="Exp-info">
+                        <h4>Architecture</h4>
+                        <span class="Sub-text">Société Claret et Lebecq</span>
+                    </div>
+                    <p class="Date">Decembre 2019</p>
+                </div>
+            </article>
+            <article>
+                <h3>expérience professionnelle</h3>
+                <div class="survol-item">
+                    <div class="Exp-info">
+                        <h4>Equipier polyvalent</h4>
+                        <span class="Sub-text">Mcdo Blagnac</span>
+                    </div>
+                    <p class="Date">Janvier 2023 - Mars 2023</p>
+                </div>
+                <div class="survol-item">
+                    <div class="Exp-info">
+                        <h4>Commis d'étage </h4>
+                        <span class="Sub-text">Les Prés d'Eugénis les bains maison Guérard</span>
+                    </div>
+                    <p class="Date">Avril 2023 - Janvier 2026</p>
+                </div>
+                <div class="survol-item">
+                    <div class="Exp-info">
+                        <h4>Employé qualifié d'usine </h4>
+                        <span class="Sub-text">effimum propreté</span>
+                    </div>
+                    <p class="Date">Février 2026 - En cours</p>
+                </div>
             </article>
         </section>
     </main>
     <footer>
+        <div class="Social-icons">
+            <a href="https://linkedin.com/in/jason-becq-131992408">
+            <img src="images/linkedin.png" alt="image Linkdin">
+            </a>
+            <a href="https://github.com/Yume30">
+            <img src="images/github.png" alt="image GitHub">
+            </a>
+            <a href="https://www.instagram.com/yume30_/?hl=fr">
+            <img src="images/instagram.png" alt="image Instagram">
+            </a>
+        </div>
+        <p>mis a jour le : <time datetime="2026-05-11">11/05/2026</time></p>
     </footer>
 </body>
 </html>
